@@ -1,0 +1,6 @@
+{
+  "name": "MediCore HMS",
+  "description": "A premium, modular Hospital Management System landing page and interactive platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
